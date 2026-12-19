@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "part-1-theory",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--dir", "presentations/2026-12-llm-wiki-for-managers-part-1-theory", "exec", "slidev", "--port", "3030"],
+      "port": 3030
+    },
+    {
+      "name": "part-2-workshop",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--dir", "presentations/2026-12-llm-wiki-for-managers-part-2-workshop", "exec", "slidev", "--port", "3031"],
+      "port": 3031
+    }
+  ]
+}

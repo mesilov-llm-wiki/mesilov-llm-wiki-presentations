@@ -1,0 +1,16 @@
+{
+  "name": "2026-12-llm-wiki-for-managers-part-1-theory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/deck-to-slidev.mjs",
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "devDependencies": {
+    "@iconify-json/ph": "catalog:",
+    "@slidev/cli": "catalog:",
+    "playwright-chromium": "catalog:"
+  }
+}

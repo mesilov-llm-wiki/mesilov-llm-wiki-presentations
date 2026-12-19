@@ -1,0 +1,24 @@
+<section id="okfv02" class="alt" data-transition="fade">
+<div class="head rise">
+<h2 class="wk-title">OKF v0.2: сигналы доверия (июль 2026)</h2>
+</div>
+<div class="row rise" style="--i:1; gap:24px; align-items:stretch">
+<div class="card grow" style="padding:24px"><p class="tag">sources</p><p class="small">Откуда пришло содержимое</p></div>
+<div class="card grow" style="padding:24px"><p class="tag">generated</p><p class="small">Кто написал текст и когда</p></div>
+<div class="card grow" style="padding:24px"><p class="tag">verified</p><p class="small">Кто или что подтвердило</p></div>
+<div class="card grow" style="padding:24px"><p class="tag">status</p><p class="small">draft, stable или deprecated</p></div>
+<div class="card grow" style="padding:24px"><p class="tag">stale_after</p><p class="small">Когда концепт устареет</p></div>
+</div>
+<div class="row rise" style="--i:2; gap:16px; align-items:stretch">
+<div class="node grow"><p class="strong">Unverified</p><p class="small">написал агент</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node grow"><p class="strong">Machine-Confirmed</p><p class="small">проверил другой агент</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node nodewiki grow"><p class="strong">Human-Reviewed</p><p class="small">проверил человек</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node nodeink grow"><p class="strong" style="color:#F1EDE4">Stale</p><p class="small" style="color:#B9BFCC">прошёл stale_after</p></div>
+</div>
+<p class="small rise" style="--i:2">Уровень доверия выводится из verified — это «рекомендательные сигналы, а не контроль доступа». Устареть может страница на любом уровне.</p>
+<div class="bar-accent rise" style="--i:3"><p class="bar-accent-t">Поле — не процесс: в день stale_after ничто не проснётся и не перепишет страницу.</p></div>
+<aside>Многие объяснения, включая популярные видео, говорят, что у OKF нет механизма свежести. Это было верно шесть недель: v0.2 добавил поля sources, generated, verified, status и stale_after. Но честный предел остаётся: stale_after — просто дата в файле. Формат сообщает, какие страницы просрочены, а работу должно делать что-то ещё. Это «что-то» — тема раздела о командах.</aside>
+</section>

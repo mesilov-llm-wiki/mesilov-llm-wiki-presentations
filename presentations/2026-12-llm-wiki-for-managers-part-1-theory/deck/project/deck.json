@@ -1,0 +1,26 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-11-26T01:00:00Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "LLM-вики простыми словами",
+  "order": ["cover", "before", "wikis", "whatis", "withllm", "hook", "problem", "define", "roles", "coding", "layers", "schema", "ops", "files", "example", "okf", "okflimits", "okfv02", "thinking", "compare", "whyfolder", "ragwins", "cost", "scale", "irony", "cascade", "myths", "ontology", "team", "runner", "evening", "shifts", "outro", "sources"],
+  "sections": {
+    "s1": {"description": "Вступление: от заметки Karpathy до стандарта Google за квартал", "start": "cover"},
+    "s2": {"description": "Проблема RAG и идея LLM-вики", "start": "problem"},
+    "s3": {"description": "Кодинг пришёл к тому же раньше", "start": "coding"},
+    "s4": {"description": "Как устроена LLM-вики: три слоя, три операции, два файла", "start": "layers"},
+    "s5": {"description": "Google Open Knowledge Format: что стандартизирует и чего нет", "start": "okf"},
+    "s6": {"description": "LLM-вики против RAG и длинного контекста", "start": "thinking"},
+    "s7": {"description": "Экономика и пределы масштаба", "start": "cost"},
+    "s8": {"description": "Риски, мифы и онтология", "start": "cascade"},
+    "s9": {"description": "Командная вики и обслуживание по расписанию", "start": "team"},
+    "s10": {"description": "Как начать и что всё это значит", "start": "evening"}
+  },
+  "faces": {
+    "manrope": {"family": "Manrope", "href": "https://fonts.googleapis.com/css2?family=Manrope:wght@500..800&display=swap"},
+    "inter": {"family": "Inter", "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"},
+    "jetbrains-mono": {"family": "JetBrains Mono", "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"}
+  },
+  "designSystems": []
+}

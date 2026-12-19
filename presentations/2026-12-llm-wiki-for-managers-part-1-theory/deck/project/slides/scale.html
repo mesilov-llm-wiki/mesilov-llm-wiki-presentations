@@ -1,0 +1,32 @@
+<section id="scale" class="alt" data-transition="fade">
+<div class="head rise">
+<h2 class="wk-title">Предел: индекс растёт со страницами</h2>
+</div>
+<div class="rowl rise" style="--i:1">
+<div class="col" style="width:760px; flex:none; gap:16px">
+<p class="strong">Токены индекса перед каждым ответом</p>
+<div class="bars">
+<div class="barcol"><p class="barval">≈3 тыс.</p><div class="bar" style="height:4px"></div></div>
+<div class="barcol"><p class="barval">≈10 тыс.</p><div class="bar" style="height:9px"></div></div>
+<div class="barcol"><p class="barval">≈33 тыс.</p><div class="bar" style="height:30px"></div></div>
+<div class="barcol"><p class="barval">≈100 тыс.</p><div class="bar" style="height:90px"></div></div>
+<div class="barcol"><p class="barval">≈333 тыс.</p><div class="bar" style="height:300px"></div></div>
+</div>
+<div class="barlabels"><p class="barlab">100</p><p class="barlab">300</p><p class="barlab">1 000</p><p class="barlab">3 000</p><p class="barlab">10 000</p></div>
+<p class="small">Страниц в вики. Расчёт: 25 слов на строку индекса.</p>
+</div>
+<div class="col grow">
+<table class="tbl">
+<tr class="thr"><th style="width:36%">Размер</th><th>Как агент находит страницы</th></tr>
+<tr><td>До 100 страниц</td><td>Только index.md</td></tr>
+<tr><td class="tdacc">Сотни (Karpathy)</td><td class="tdacc">index.md + текстовый поиск</td></tr>
+<tr><td>Тысячи</td><td>Индексы по папкам + поиск</td></tr>
+<tr><td>Десятки тысяч</td><td>Гибридный поиск по страницам</td></tr>
+</table>
+<div class="card" style="padding:24px">
+<p class="small">Полевой отчёт M. Tuszynski, авг. 2026: дрейф линта — около 300 страниц; индекс перестал помещаться на ~100 000 токенов → добавил векторный индекс Postgres.</p>
+</div>
+</div>
+</div>
+<aside>Индекс — та часть, которая задаёт предел: его длина растёт с каждой страницей, а агент читает его перед каждым ответом. При 300 страницах это мелочь, при 10 000 — больше многих целых промптов. Цифра Karpathy — около 100 источников и сотен страниц; жёсткий потолок ни один первоисточник не подтверждает. OKF разрешает index.md в каждом каталоге: верхний индекс, затем индекс папки, затем один файл. Это та же progressive disclosure, что у agent skills. Отчёт Tuszynski — последняя строка таблицы, достигнутая на практике.</aside>
+</section>

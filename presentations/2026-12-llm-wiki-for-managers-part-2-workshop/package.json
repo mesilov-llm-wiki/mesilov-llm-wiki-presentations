@@ -1,0 +1,15 @@
+{
+  "name": "2026-12-llm-wiki-for-managers-part-2-workshop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "devDependencies": {
+    "@iconify-json/ph": "catalog:",
+    "@slidev/cli": "catalog:",
+    "playwright-chromium": "catalog:"
+  }
+}

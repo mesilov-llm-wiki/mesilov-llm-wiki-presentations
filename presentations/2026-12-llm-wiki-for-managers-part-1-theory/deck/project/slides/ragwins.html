@@ -1,0 +1,35 @@
+<section id="ragwins" data-transition="fade">
+<div class="head rise">
+<h2 class="wk-title">Когда RAG всё ещё выигрывает</h2>
+</div>
+<div class="dt rise" style="--i:1">
+<div class="dtrow">
+<p class="node nodeleft dtq">1. Документов больше нескольких тысяч?</p>
+<div class="dtyes"><p class="small">да</p><x-shape kind="arrow-right" class="arrow"></x-shape></div>
+<p class="node noderag dta">RAG или гибридный поиск</p>
+</div>
+<div class="dtno"><x-shape kind="arrow-down" class="arrowd"></x-shape><p class="small">нет</p></div>
+<div class="dtrow">
+<p class="node nodeleft dtq">2. Данные меняются раз в день или чаще?</p>
+<div class="dtyes"><p class="small">да</p><x-shape kind="arrow-right" class="arrow"></x-shape></div>
+<p class="node noderag dta">Запрашивайте живую систему</p>
+</div>
+<div class="dtno"><x-shape kind="arrow-down" class="arrowd"></x-shape><p class="small">нет</p></div>
+<div class="dtrow">
+<p class="node nodeleft dtq">3. У пользователей разный доступ к документам?</p>
+<div class="dtyes"><p class="small">да</p><x-shape kind="arrow-right" class="arrow"></x-shape></div>
+<p class="node noderag dta">RAG с фильтрами доступа</p>
+</div>
+<div class="dtno"><x-shape kind="arrow-down" class="arrowd"></x-shape><p class="small">нет</p></div>
+<div class="dtrow">
+<p class="node nodeleft dtq">4. Вопросы требуют синтеза по файлам?</p>
+<div class="dtyes"><p class="small">да</p><x-shape kind="arrow-right" class="arrow"></x-shape></div>
+<p class="node nodewiki dta">Постройте LLM-вики</p>
+</div>
+<div class="dtno"><x-shape kind="arrow-down" class="arrowd"></x-shape><p class="small">нет</p></div>
+<div class="dtrow">
+<p class="node nodeleft dtq">Положите файлы прямо в промпт</p>
+</div>
+</div>
+<aside>Дерево решений. Ещё два случая, где вики трудно: точное совпадение — резюме может потерять единственное нужное число, ищите по сырым источникам; юридические и аудиторские записи — переписанная страница не оригинал, нужен исходный документ с цитатой. Многие продакшн-системы используют и вики, и RAG.</aside>
+</section>

@@ -1,0 +1,31 @@
+<section id="whyfolder" class="alt" data-transition="fade">
+<div class="head rise">
+<h2 class="wk-title">Почему папка часто бьёт RAG</h2>
+</div>
+<div class="rise" style="--i:1; display:grid; grid-template-columns:repeat(2, 1fr); gap:24px">
+<div class="card" style="padding:28px; gap:10px">
+<p class="tag">КОДИНГОВЫЕ АГЕНТЫ</p>
+<p class="strong">Claude Code ушёл с RAG на агентный поиск</p>
+<p class="small">Тарик Шихипар: RAG для поиска контекста — «возможно, антипаттерн» для кодинговых агентов</p>
+</div>
+<div class="card" style="padding:28px; gap:10px">
+<p class="tag">LOCOMO · LETTA, АВГ. 2025 · БЕНЧМАРК ВЕНДОРА</p>
+<p class="small">Агент с обычными файлами</p>
+<div class="row" style="gap:16px; align-items:center"><div class="hbar" style="width:444px"></div><p class="strong">74,0%</p></div>
+<p class="small">Графовая память Mem0</p>
+<div class="row" style="gap:16px; align-items:center"><div class="hbar hbar2" style="width:411px"></div><p class="strong">68,5%</p></div>
+</div>
+<div class="card" style="padding:28px; gap:10px">
+<p class="tag">ANTHROPIC, СЕНТ. 2024</p>
+<p class="strong">База меньше 200 000 токенов (~500 страниц) — кладите всё в промпт</p>
+<p class="small">Contextual Retrieval: −49% провалов поиска, с реранкингом −67%</p>
+</div>
+<div class="card" style="padding:28px; gap:10px">
+<p class="tag">KARPATHY, АПР. 2026</p>
+<p class="strong">Индекс работает «при умеренном масштабе»</p>
+<p class="small">…и избавляет от embedding-инфраструктуры. Но он не говорит, что поиск устарел.</p>
+</div>
+</div>
+<p class="key rise" style="--i:2">Общая причина: модель 2026 года сама читает оглавление и выбирает, что открыть.</p>
+<aside>Четыре источника указывают в одну сторону, но у каждого свои границы. Claude Code — про кодовые базы, не про любые данные. Letta — один бенчмарк от вендора на разговорной памяти, и их файловый поиск сам по себе семантический; вывод скромный: специализированная память не обошла самый простой дизайн. Anthropic — малым коллекциям не нужен конвейер. Karpathy — самое осторожное заявление. Общая причина: модель 2023 года требовала, чтобы кто-то выбрал ей материал, модель 2026 года выбирает сама. Леса, помогавшие старой модели, теперь мешают.</aside>
+</section>

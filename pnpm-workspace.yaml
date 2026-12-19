@@ -1,0 +1,13 @@
+# Каждая папка в presentations/ — отдельная колода Slidev.
+packages:
+  - presentations/*
+
+# Одна версия инструментов на все презентации: в package.json колоды пишем "catalog:".
+catalog:
+  "@slidev/cli": ^53.1.0
+  "@iconify-json/ph": ^1.2.2
+  playwright-chromium: ^1.65.1
+
+# playwright-chromium скачивает Chromium для `pnpm export` (PDF).
+allowBuilds:
+  playwright-chromium: true
